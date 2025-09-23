@@ -1,4 +1,5 @@
 High-Level Context Diagram
+[Untitled Diagram.drawio](https://github.com/user-attachments/files/22501676/Untitled.Diagram.drawio)
 
 This diagram shows the major actors (Users, Provider, Admin, Database) and the main epics (Restaurant Search & Filter, Map & Geocoding Visualization, Rankings & Insights, Data Refresh/Admin Tools). It illustrates how external actors interact with the SafeEats NYC system and how information flows.
 
