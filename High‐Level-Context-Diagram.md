@@ -1,9 +1,9 @@
-High-Level Context Diagram
+**High-Level Context Diagram**
 [Untitled Diagram.drawio](https://github.com/user-attachments/files/22501676/Untitled.Diagram.drawio)
 
 This diagram shows the major actors (Users, Provider, Admin, Database) and the main epics (Restaurant Search & Filter, Map & Geocoding Visualization, Rankings & Insights, Data Refresh/Admin Tools). It illustrates how external actors interact with the SafeEats NYC system and how information flows.
 
-User Personas
+**User Personas**
 Users
 
 In SafeEats NYC, users include NYC residents, tourists, parents, and food critics.
@@ -21,7 +21,7 @@ Database
 
 The PostgreSQL database stores the cleaned inspection data. It serves as the backbone of the application, powering search, visualization, and ranking features.
 
-Epics
+**Epics**
 Restaurant Search & Filter
 
 Users can search for restaurants by name, cuisine, or borough. They can filter based on inspection grade or specific violations.
